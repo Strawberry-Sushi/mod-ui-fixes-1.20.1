@@ -1,4 +1,4 @@
-# Mod UI Fixes (Forge 1.20.1)
+# ModUiFixes (Forge)
 
 **Summary (EN):** Makes hardcoded English text in Mine and Slash, Bountiful and several other mods translatable, so tooltips, menus and messages can be shown in your language.
 

@@ -1,4 +1,4 @@
-# Mod UI Fixes (Forge 1.20.1)
+# ModUiFixes (Forge)
 
 Mod UI Fixes is a small mod for Forge 1.20.1 modpacks. It was made for **Craft to Exile 2**, but works in any 1.20.1 pack that has the mods it patches.
 
