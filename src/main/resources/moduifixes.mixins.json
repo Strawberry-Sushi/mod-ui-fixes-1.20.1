@@ -1,0 +1,33 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "moduifixes.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "fancymenu.AbstractElementMixin",
+    "fancymenu.WidgetTooltipTextMixin",
+    "keyflow.ActionEntryMixin",
+    "keyflow.ProfileManagerMixin",
+    "mnsextras.ShopItemButtonMixin",
+    "mnsextras.ShopScreenMixin",
+    "mcjty.AbstractLabelMixin",
+    "mcjty.ToggleButtonMixin",
+    "mcjty.WindowMixin",
+    "mcjty.TooltipBuilderMixin",
+    "mcjty.TooltipRenderMixin",
+    "bountiful.BountyDataEntryMixin",
+    "bountiful.BountyTypeEntityMixin",
+    "chatplus.ChatTabMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "plugin": "moduifixes.LiteralPlugin",
+  "mixins": [
+    "literal.MnsLiteralMixin",
+    "literal.ArmorsLiteralMixin",
+    "literal.TooltipLiteralMixin",
+    "literal.ItemLiteralMixin",
+    "literal.InterfaceLiteralMixin"
+  ]
+}

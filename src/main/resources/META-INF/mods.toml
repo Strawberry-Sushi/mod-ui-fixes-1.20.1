@@ -1,0 +1,88 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="moduifixes"
+version="1.7.1"
+displayName="Mod UI Fixes"
+authors="StrawberrySushi_"
+logoFile="logo.png"
+logoBlur=false
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Client-side UI fixes for Forge 1.20.1, mostly so that translations show up.
+
+- MnS Extras: hard-coded profession shop texts ("Insufficient funds!", "No items available") use translation keys, so a resource pack can translate them.
+- MnS Extras: profession shop item names come from the items' own translations.
+- ChatPlus: chat tab names (All, Damage, Loot, Party Chat) use translation keys.
+- KeyFlow: wheel menu action names (pack-profile.json overrides) use translation keys.
+- FancyMenu: button tooltips and labels use translation keys.
+- Bountiful: XP reward names, "Kill" objectives and bounty titles use translation keys, including bounties that already exist.
+- Mine and Slash, CTE2 Modpack Armors: hard-coded English texts use translation keys.
+- McJtyLib (RFTools, XNet and others): GUI labels, toggle buttons, window tooltips, item tooltip parameters and the "Press F1 for help" hint use translation keys.
+
+Every fix is optional: if a target mod is missing or has changed, that fix is skipped.
+'''
+
+[[dependencies.moduifixes]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="mns_extras"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="keyflow"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="fancymenu"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.moduifixes]]
+modId="mcjtylib"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="bountiful"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="mmorpg"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="chatplus"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
