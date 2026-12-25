@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.7.2
 - 라이선스를 LGPL-3.0-only로 변경. 1.7.1까지는 MIT로 배포했습니다.
 
 ## 1.7.1

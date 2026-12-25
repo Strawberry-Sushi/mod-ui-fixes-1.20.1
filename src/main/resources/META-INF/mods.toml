@@ -4,7 +4,7 @@ license="LGPL-3.0-only"
 
 [[mods]]
 modId="moduifixes"
-version="1.7.1"
+version="1.7.2"
 displayName="Mod UI Fixes"
 authors="StrawberrySushi_"
 logoFile="logo.png"

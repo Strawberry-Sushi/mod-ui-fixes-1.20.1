@@ -104,6 +104,12 @@ Copyright (c) 2026 StrawberrySushi_
 
 ## Changelog (CurseForge file upload)
 
+### 1.7.2
+* **Changed:** the license is now LGPL-3.0-only (was MIT). No functional changes.
+
+### 1.7.2 (한국어)
+* **변경:** 라이선스를 MIT에서 LGPL-3.0-only로 바꿨습니다. 기능 변경은 없습니다.
+
 ### 1.7.1
 * **New:** ChatPlus chat tab names (All, Damage, Loot, Party Chat) can be translated. Your config file is not changed.
 * **New:** hardcoded tooltips of Mine and Meals, Stalwart Dungeons, Monster Plus, Seadwellers, MIMI, Blue Skies, Gateways to Eternity, More Sniffer Flowers and TinyMultiblockLib.
