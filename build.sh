@@ -20,6 +20,7 @@ case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) ;; *) CP="${CP//;/:}" ;; esac
 rm -rf "$W"; mkdir -p "$W/stage"
 "$JDK/javac" --release 17 -encoding UTF-8 -proc:none -cp "$CP" -d "$W/stage" $(find "$HERE/src/main/java" -name '*.java')
 cp -r "$HERE/src/main/resources/." "$W/stage/"
+cp "$HERE/LICENSE" "$HERE/LICENSE.GPL" "$W/stage/"
 rm -f "$OUT"
 (cd "$W/stage" && "$JDK/jar" --create --file "$OUT" --manifest META-INF/MANIFEST.MF $(find . -type f ! -name MANIFEST.MF | sed 's|^\./||'))
 echo "built: $OUT"

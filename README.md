@@ -40,7 +40,9 @@ Several mods draw text from fixed English strings instead of translation keys, s
 * Tested with: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12
 
 ### License
-MIT
+Copyright (c) 2026 StrawberrySushi_
+
+[LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). You may include this mod in any modpack. If you distribute a modified version, you must publish its source under the same license. Versions up to 1.7.1 were released under MIT.
 
 ## Screenshots
 
@@ -128,4 +130,6 @@ Mod UI Fixes는 Forge 1.20.1 모드팩용 작은 모드입니다. **Craft to Exi
 * 테스트한 버전: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12
 
 ### 라이선스
-MIT
+Copyright (c) 2026 StrawberrySushi_
+
+[LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). 모드팩에 자유롭게 넣을 수 있습니다. 수정한 버전을 배포할 때는 같은 라이선스로 소스를 공개해야 합니다. 1.7.1까지는 MIT로 배포했습니다.
