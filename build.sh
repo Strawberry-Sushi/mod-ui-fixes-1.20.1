@@ -11,10 +11,10 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && (pwd -W 2>/dev/null || pwd))"
 L="$MC_LIBS"
 JDK="$JAVA_HOME/bin"
-VER=1.7.2
+VER=1.8.0
 OUT="$HERE/moduifixes-$VER-forge-1.20.1.jar"
 W="$HERE/build"
-CP="$L/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar;$L/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar;$L/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar;$L/com/mojang/brigadier/1.3.11/brigadier-1.3.11.jar;$MNS_JAR;$MCJTY_JAR;$L/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar;$L/net/minecraftforge/forge/1.20.1-47.4.0/forge-1.20.1-47.4.0-universal.jar;$L/net/minecraftforge/fmlcore/1.20.1-47.4.0/fmlcore-1.20.1-47.4.0.jar;$L/net/minecraftforge/javafmllanguage/1.20.1-47.4.0/javafmllanguage-1.20.1-47.4.0.jar;$L/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+CP="$L/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar;$L/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar;$L/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar;$L/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar;$MNS_JAR;$MCJTY_JAR;$L/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar;$L/net/minecraftforge/forge/1.20.1-47.4.0/forge-1.20.1-47.4.0-universal.jar;$L/net/minecraftforge/fmlcore/1.20.1-47.4.0/fmlcore-1.20.1-47.4.0.jar;$L/net/minecraftforge/javafmllanguage/1.20.1-47.4.0/javafmllanguage-1.20.1-47.4.0.jar;$L/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
 # Linux/macOS는 classpath 구분자가 ':' 이다
 case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) ;; *) CP="${CP//;/:}" ;; esac
 rm -rf "$W"; mkdir -p "$W/stage"

@@ -17,7 +17,8 @@
     "mcjty.TooltipRenderMixin",
     "bountiful.BountyDataEntryMixin",
     "bountiful.BountyTypeEntityMixin",
-    "chatplus.ChatTabMixin"
+    "chatplus.ChatTabMixin",
+    "minecraft.ClientLanguageMixin"
   ],
   "injectors": {
     "defaultRequire": 0
@@ -28,6 +29,7 @@
     "literal.ArmorsLiteralMixin",
     "literal.TooltipLiteralMixin",
     "literal.ItemLiteralMixin",
-    "literal.InterfaceLiteralMixin"
+    "literal.InterfaceLiteralMixin",
+    "literal.ApocalypseNowLiteralMixin"
   ]
 }

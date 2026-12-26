@@ -4,7 +4,7 @@ license="LGPL-3.0-only"
 
 [[mods]]
 modId="moduifixes"
-version="1.7.2"
+version="1.8.0"
 displayName="Mod UI Fixes"
 authors="StrawberrySushi_"
 logoFile="logo.png"
@@ -21,6 +21,7 @@ Client-side UI fixes for Forge 1.20.1, mostly so that translations show up.
 - Bountiful: XP reward names, "Kill" objectives and bounty titles use translation keys, including bounties that already exist.
 - Mine and Slash, CTE2 Modpack Armors: hard-coded English texts use translation keys.
 - McJtyLib (RFTools, XNet and others): GUI labels, toggle buttons, window tooltips, item tooltip parameters and the "Press F1 for help" hint use translation keys.
+- Apocalypse Now: hard-coded tooltips, container names and messages use translation keys, and its corrupted Korean file is ignored.
 
 Every fix is optional: if a target mod is missing or has changed, that fix is skipped.
 '''
@@ -75,6 +76,13 @@ side="CLIENT"
 
 [[dependencies.moduifixes]]
 modId="mmorpg"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="apocalypsenow"
 mandatory=false
 versionRange="*"
 ordering="NONE"
