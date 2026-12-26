@@ -80,6 +80,10 @@ Every line below was fixed English text that a resource pack could not change. I
 **ChatPlus**
 * Chat tab names: All, Damage, Loot and Party Chat. Tabs you renamed yourself stay as they are, and your config file is not changed.
 
+**Structure Credits**
+
+* Structure Credits 4.0: structure names on the screen are translated (`structure.<mod>.<name>` keys from a resource pack). Names you set in its config stay as they are.
+
 ### Languages
 * A **Korean** translation is included.
 * For another language, add the `moduifixes.*` keys to a resource pack. Without a translation the original English text is shown.
@@ -93,7 +97,7 @@ Every line below was fixed English text that a resource pack could not change. I
 ### Requirements
 * Minecraft 1.20.1, Forge 47 or newer
 * No required dependencies. Each fix applies only when its mod is installed; if a mod is missing or has changed, that fix is skipped.
-* Tested with: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Apocalypse Now 3.0.5
+* Tested with: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Structure Credits 4.0, Apocalypse Now 3.0.5
 
 ### License
 Copyright (c) 2026 StrawberrySushi_
@@ -226,6 +230,10 @@ Mod UI Fixes는 Forge 1.20.1 모드팩용 작은 모드입니다. **Craft to Exi
 **ChatPlus**
 * 채팅 탭 이름: All, Damage, Loot, Party Chat. 직접 바꾼 탭 이름은 그대로이고, 설정 파일은 바꾸지 않습니다.
 
+**Structure Credits**
+
+* Structure Credits 4.0: 화면에 뜨는 구조물 이름 번역 (리소스팩의 `structure.<모드>.<이름>` 키 사용). config에 직접 정한 이름은 그대로입니다.
+
 ### 언어
 * **한국어** 번역이 들어 있습니다.
 * 다른 언어는 리소스팩에 `moduifixes.*` 키를 추가하면 됩니다. 번역이 없으면 원래 영어가 나옵니다.
@@ -239,7 +247,7 @@ Mod UI Fixes는 Forge 1.20.1 모드팩용 작은 모드입니다. **Craft to Exi
 ### 요구 사항
 * Minecraft 1.20.1, Forge 47 이상
 * 꼭 필요한 선행 모드는 없습니다. 설치된 대상 모드에만 적용되며, 모드가 없거나 바뀌었으면 그 수정만 건너뜁니다.
-* 테스트한 버전: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Apocalypse Now 3.0.5
+* 테스트한 버전: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Structure Credits 4.0, Apocalypse Now 3.0.5
 
 ### 라이선스
 Copyright (c) 2026 StrawberrySushi_

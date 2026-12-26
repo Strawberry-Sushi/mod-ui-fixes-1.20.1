@@ -32,6 +32,7 @@ Several mods draw text from fixed English strings instead of translation keys, s
 **Other UI**
 * MnS Extras: profession shop messages, and item names (only when the shop uses the item's original name; custom names are kept).
 * ChatPlus: chat tab names (All, Damage, Loot, Party Chat). Tabs you renamed yourself stay as they are.
+* Structure Credits 4.0: structure names on the screen are translated (`structure.<mod>.<name>` keys from a resource pack). Names you set in its config stay as they are.
 * KeyFlow: wheel menu action names.
 * FancyMenu: button tooltips and labels.
 * McJtyLib mods (RFTools, XNet and others): GUI labels, buttons and tooltips.
@@ -49,7 +50,7 @@ Several mods draw text from fixed English strings instead of translation keys, s
 ### Requirements
 * Minecraft 1.20.1, Forge 47 or newer
 * No required dependencies. Each fix applies only when its mod is installed; if a mod is missing or has changed, that fix is skipped.
-* Tested with: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Apocalypse Now 3.0.5
+* Tested with: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Structure Credits 4.0, Apocalypse Now 3.0.5
 
 ### License
 Copyright (c) 2026 StrawberrySushi_
@@ -84,6 +85,7 @@ Mod UI Fixes는 Forge 1.20.1 모드팩용 작은 모드입니다. **Craft to Exi
 **그 밖의 화면**
 * MnS Extras: 전문기술 상점 문구와 아이템 이름 (상점이 아이템 원래 이름을 쓸 때만. 따로 붙인 이름은 그대로 둡니다).
 * ChatPlus: 채팅 탭 이름(All, Damage, Loot, Party Chat). 직접 바꾼 탭 이름은 그대로입니다.
+* Structure Credits 4.0: 화면에 뜨는 구조물 이름 번역 (리소스팩의 `structure.<모드>.<이름>` 키 사용). config에 직접 정한 이름은 그대로입니다.
 * KeyFlow: 휠 메뉴 동작 이름.
 * FancyMenu: 버튼 툴팁과 라벨.
 * McJtyLib 기반 모드(RFTools, XNet 등): GUI 라벨, 버튼, 툴팁.
@@ -101,7 +103,7 @@ Mod UI Fixes는 Forge 1.20.1 모드팩용 작은 모드입니다. **Craft to Exi
 ### 요구 사항
 * Minecraft 1.20.1, Forge 47 이상
 * 꼭 필요한 선행 모드는 없습니다. 설치된 대상 모드에만 적용되며, 모드가 없거나 바뀌었으면 그 수정만 건너뜁니다.
-* 테스트한 버전: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Apocalypse Now 3.0.5
+* 테스트한 버전: Mine and Slash 6.4.13, CTE2 Modpack Armors 1.0.3, Bountiful 6.0.4, Mine and Meals 0.50, Stalwart Dungeons 1.2.8, Monster Plus 1.1.6.1, MIMI 4.3.1, More Sniffer Flowers 6.7.2, ChatPlus 2.8.1, KeyFlow 1.10, FancyMenu 3.9.12, MnS Extras 0.2, Blue Skies 1.3.31, Gateways to Eternity 4.2.6, Seadwellers 2.9.9, McJtyLib 8.0.12, Structure Credits 4.0, Apocalypse Now 3.0.5
 
 ### 라이선스
 Copyright (c) 2026 StrawberrySushi_
@@ -111,6 +113,12 @@ Copyright (c) 2026 StrawberrySushi_
 ---
 
 ## Changelog (CurseForge file upload)
+
+### 1.9.0
+* **New:** structure names shown by Structure Credits 4.0 can be translated. A translation from a resource pack is needed; without one the English name stays.
+
+### 1.9.0 (한국어)
+* **추가:** Structure Credits 4.0이 화면에 띄우는 구조물 이름 번역. 리소스팩에 번역이 있어야 하며, 없으면 영어로 나옵니다.
 
 ### 1.8.0
 * **New:** Apocalypse Now 3.0.5 hardcoded tooltips, container names and character messages can be translated (Korean included). In multiplayer, the messages need the mod on the server too.

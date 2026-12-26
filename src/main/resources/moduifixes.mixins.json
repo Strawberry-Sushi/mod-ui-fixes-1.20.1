@@ -18,6 +18,7 @@
     "bountiful.BountyDataEntryMixin",
     "bountiful.BountyTypeEntityMixin",
     "chatplus.ChatTabMixin",
+    "structurecredits.DisplayNameMixin",
     "minecraft.ClientLanguageMixin"
   ],
   "injectors": {
